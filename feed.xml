@@ -2,9 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-free-ai-coding — what changed</title>
   <subtitle>Free LLM APIs and coding agents arriving, changing and dying, as the probes that run twice a week see it.</subtitle>
-  <id>https://mvalentsev.github.io/awesome-free-ai-coding/feed.xml</id>
-  <link rel="self" href="https://mvalentsev.github.io/awesome-free-ai-coding/feed.xml"/>
-  <link rel="alternate" href="https://github.com/mvalentsev/awesome-free-ai-coding"/>
+  <id>https://yeye19905476-arch.github.io/awesome-free-ai-coding/feed.xml</id>
+  <link rel="self" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/feed.xml"/>
+  <link rel="alternate" href="https://github.com/yeye19905476-arch/awesome-free-ai-coding"/>
   <updated>2026-12-25T20:06:46Z</updated>
   <author><name>freetier-radar</name></author>
   <entry>
@@ -80,7 +80,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/codebuddy/20261224T124029Z</id>
     <title>Archived: WorkBuddy (Tencent)</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/codebuddy/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/codebuddy/"/>
     <updated>2026-12-24T12:40:29Z</updated>
     <summary type="text">3 failed probes in a row, last passed 2026-12-17</summary>
   </entry>
@@ -122,7 +122,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/evot/20261221T232742Z</id>
     <title>Archived: Evot</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/evot/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/evot/"/>
     <updated>2026-12-21T23:27:42Z</updated>
     <summary type="text">delisted on 2026-12-21: the terms now list only your own keys or local models and paid access through Evot Premium</summary>
   </entry>
@@ -220,7 +220,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/models/codebuddy/20261218T211328Z</id>
     <title>Free models changed: WorkBuddy (Tencent)</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/codebuddy/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/codebuddy/"/>
     <updated>2026-12-18T21:13:28Z</updated>
     <summary type="text">added deepseek-v4.1-flash-1214 · free models: deepseek-v4.1-flash-1214</summary>
   </entry>
@@ -262,7 +262,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/mixedbread/20261218T091757Z</id>
     <title>Archived: Mixedbread</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/mixedbread/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/mixedbread/"/>
     <updated>2026-12-18T09:17:57Z</updated>
     <summary type="text">delisted on 2026-12-18: Starter credits do not cover Toast 1 because Chat Completions and Responses require Scale or Enterprise</summary>
   </entry>
