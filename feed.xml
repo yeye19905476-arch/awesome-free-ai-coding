@@ -2,9 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>awesome-free-ai-coding — what changed</title>
   <subtitle>Free LLM APIs and coding agents arriving, changing and dying, as the probes that run twice a week see it.</subtitle>
-  <id>https://mvalentsev.github.io/awesome-free-ai-coding/feed.xml</id>
-  <link rel="self" href="https://mvalentsev.github.io/awesome-free-ai-coding/feed.xml"/>
-  <link rel="alternate" href="https://github.com/mvalentsev/awesome-free-ai-coding"/>
+  <id>https://yeye19905476-arch.github.io/awesome-free-ai-coding/feed.xml</id>
+  <link rel="self" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/feed.xml"/>
+  <link rel="alternate" href="https://github.com/yeye19905476-arch/awesome-free-ai-coding"/>
   <updated>2027-01-02T13:42:04Z</updated>
   <author><name>freetier-radar</name></author>
   <entry>
@@ -31,7 +31,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/tencent-tokenhub/20270101T014229Z</id>
     <title>Archived: Tencent Cloud TokenHub</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/tencent-tokenhub/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/tencent-tokenhub/"/>
     <updated>2027-01-01T01:42:29Z</updated>
     <summary type="text">vendor announced availability through 2026-12-31</summary>
   </entry>
@@ -52,7 +52,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/inferaft/20261231T143453Z</id>
     <title>Archived: Inferaft</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/inferaft/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/inferaft/"/>
     <updated>2026-12-31T14:34:53Z</updated>
     <summary type="text">delisted on 2026-12-31: the free daily text allowance ended early and new text requests require credits, a paid plan or an eligible pass</summary>
   </entry>
@@ -143,14 +143,14 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/added/inferaft/20261229T010340Z</id>
     <title>Added: Inferaft</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/inferaft/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/inferaft/"/>
     <updated>2026-12-29T01:03:40Z</updated>
     <summary type="text">Daily token allowance for coding and chat with Google sign-in, subject to available capacity. · free models: deepseek-v4.1-flash-1214</summary>
   </entry>
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/inception-labs/20261229T010010Z</id>
     <title>Archived: Inception Labs (Mercury)</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/inception-labs/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/inception-labs/"/>
     <updated>2026-12-29T01:00:10Z</updated>
     <summary type="text">vendor announced availability through 2026-12-28</summary>
   </entry>
@@ -178,14 +178,14 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/oaklm/20261228T192112Z</id>
     <title>Archived: OakLM</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/oaklm/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/oaklm/"/>
     <updated>2026-12-28T19:21:12Z</updated>
     <summary type="text">delisted on 2026-12-28: new accounts are no longer offered signup credit on the pricing page</summary>
   </entry>
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/thegitai/20261228T192112Z</id>
     <title>Archived: TheGitAI</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/thegitai/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/thegitai/"/>
     <updated>2026-12-28T19:21:12Z</updated>
     <summary type="text">delisted on 2026-12-28: the public plan table now starts at Lite and no longer lists included usage on a free plan</summary>
   </entry>
@@ -213,7 +213,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/archived/cheapllm-shop/20261227T124954Z</id>
     <title>Archived: cheapllm.shop</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/cheapllm-shop/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/cheapllm-shop/"/>
     <updated>2026-12-27T12:49:54Z</updated>
     <summary type="text">delisted on 2026-12-27: Qwen and DeepSeek both require prepaid credit, even with an existing key. Creating a key is still free</summary>
   </entry>
@@ -262,7 +262,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/models/cheapllm-shop/20261225T000311Z</id>
     <title>Free models changed: cheapllm.shop</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/cheapllm-shop/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/cheapllm-shop/"/>
     <updated>2026-12-25T00:03:11Z</updated>
     <summary type="text">added qwen4-35b-a3b · free models: qwen4-35b-a3b</summary>
   </entry>
@@ -311,7 +311,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/models/thegitai/20261224T180739Z</id>
     <title>Free models changed: TheGitAI</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/thegitai/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/thegitai/"/>
     <updated>2026-12-24T18:07:39Z</updated>
     <summary type="text">dropped glm-5.4 · free models: gpt-6-luna, gpt-6.1-terra, gpt-6.2-sol, claude-haiku-5.5, kimi-k3.1-pro, glm-5.3-flash, minimax-m3.1-flash, inkling-2-small, grok-4.7</summary>
   </entry>
@@ -332,7 +332,7 @@
   <entry>
     <id>tag:mvalentsev.github.io,2026:awesome-free-ai-coding/added/oaklm/20261223T200258Z</id>
     <title>Added: OakLM</title>
-    <link rel="alternate" href="https://mvalentsev.github.io/awesome-free-ai-coding/providers/oaklm/"/>
+    <link rel="alternate" href="https://yeye19905476-arch.github.io/awesome-free-ai-coding/providers/oaklm/"/>
     <updated>2026-12-23T20:02:58Z</updated>
     <summary type="text">One-time API credit for eligible new accounts. Check the prepaid balance before sending a request.</summary>
   </entry>

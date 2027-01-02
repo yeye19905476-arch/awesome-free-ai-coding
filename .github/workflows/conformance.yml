@@ -27,7 +27,6 @@ on:
       - src/freetier_radar/render.py
       - src/freetier_radar/prober.py
       - .github/workflows/conformance.yml
-      - .github/actions/setup-uv/action.yml
 
 permissions:
   contents: read
@@ -50,7 +49,11 @@ jobs:
           fi
       - uses: actions/checkout@v7
 
-      - uses: ./.github/actions/setup-uv
+      # Exact by necessity — see the note in ci.yml.
+      - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          python-version: "3.12"
+
       - run: uv sync --locked
 
       # The oldest from the constants the files print, the newest from PyPI
